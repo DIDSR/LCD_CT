@@ -1,6 +1,6 @@
 function ROCdata=roc(varargin)
 % ROC - Receiver Operating Characteristics.
-% The ROC graphs are a useful tecnique for organizing classifiers and
+% The ROC graphs are a useful technique for organizing classifiers and
 % visualizing their performance. ROC graphs are commonly used in medical
 % decision making.
 % If you have downloaded partest

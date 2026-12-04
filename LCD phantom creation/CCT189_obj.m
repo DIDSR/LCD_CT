@@ -5,7 +5,7 @@ function [cct189_disk_geo, cct189_bkg_geo] = CCT189_obj(diameter, mu_bkg)
 % Check here for the CCT189 specifications: https://www.phantomlab.com/catphan-mita
 % Input:
 %   diameter: phantom cylinder size, in mm, default being 200. (to simulate
-%           ody size, set 'diameter' to 300.
+%           body size, set 'diameter' to 300.
 %   mu_bkg: attenuation value of the background material, in mm^(-1), default being set to
 %           0.2059 mm^-1, attenuation coefficient of water at 60 KeV according to NIST table. 
 

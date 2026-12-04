@@ -70,7 +70,7 @@ for iI = 1:n_I0
     sa_allrecon = zeros(nx, ny, n_sa, n_recon_option);
     for k=1:n_recon_option
         
-        % construct filenames according the saved data strucutre
+        % construct filenames according the saved data structure
         recon_option = all_recon_type{k};
         I0_string = ['I0_' sprintf('%03d', dose(iI))];
         folder_sp = [data_folder 'sp/' I0_string  '/' recon_option '/'];
@@ -179,6 +179,6 @@ fn_save = 'liver_lcd_results.mat';
 save(fn_save ,'auc_all','snr_all', 'dose', 'aucmean', 'aucse','snrmean','snrse', 'all_recon_type', 'insert_string');
 fprintf('Liver_LCD test results are saved to %s\n',fn_save);
 if(~use_large_dataset)
-    warning('"use_large_dataset" is to "flase". AUC values may be random without a clear trend due to extremely small training and testing sample sizes. Set "~use_large_dataset" to "true" to obtain more accurate AUC results using the liver_lcd full dataset.')
+    warning('"use_large_dataset" is to "false". AUC values may be random without a clear trend due to extremely small training and testing sample sizes. Set "~use_large_dataset" to "true" to obtain more accurate AUC results using the liver_lcd full dataset.')
 end 
 disp('Successful test run of LCD test with the small liver-lcd dataset.')

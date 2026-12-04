@@ -7,7 +7,7 @@ function [auc, snr,t_sa, t_sp, meanSA, meanSP, meanSig, tplimg, chimg, k_ch]=dog
 %   :trimg_sa: the training set of signal-absent (SA) images;
 %   :trimg_sp: the training set of signal-present (SP) images;
 %   :testimg_sa: the test set of signal-absent images; 
-%   :testimg_sp: the test set of signal-present iamges;
+%   :testimg_sp: the test set of signal-present images;
 %   :DOGtype: 'dense' or 'sparse' (default is 'dense'), based on the parameter settings in Abbey&Barrett2001-josa-v18n3.
 %
 % :Returns:
@@ -17,8 +17,8 @@ function [auc, snr,t_sa, t_sp, meanSA, meanSP, meanSig, tplimg, chimg, k_ch]=dog
 %   :t_sa: t-scores of SA cases
 %   :t_sp: t-scores of SP cases
 %   :meanSA: mean of training SP ROIs 
-%   :meanSP: mean of traning SA ROIs
-%   :meanSig: mean singal images (= meanSP-meanSA)
+%   :meanSP: mean of training SA ROIs
+%   :meanSig: mean signal images (= meanSP-meanSA)
 %   :tplimg: the template of the model observer
 %   :chimg: channel images
 %   :k_ch: the channelized data covariance matrix estimated from the training data 

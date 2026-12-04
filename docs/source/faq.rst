@@ -46,7 +46,7 @@ Now retry rerunning the `test.m`
 2. Matlab version errors
 ------------------------
 
-Both of the error messages below indicate an imcompatible Matlab version (Release before 2016b). To avoid this error consider following the Octave install instructions above
+Both of the error messages below indicate an incompatible Matlab version (Release before 2016b). To avoid this error consider following the Octave install instructions above
 
 .. code-block:: octave
 

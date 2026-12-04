@@ -6,7 +6,7 @@ function [auc, snr,t_sa, t_sp, meanSA, meanSP, meanSig, tplimg, chimg, k_ch]=lg_
 %   :trimg_sa: the training set of signal-absent (SA) images;
 %   :trimg_sp: the training set of signal-present (SP) images;
 %   :testimg_sa: the test set of signal-absent images; 
-%   :testimg_sp: the test set of signal-present iamges;
+%   :testimg_sp: the test set of signal-present images;
 %   :ch_width: channel width parameter; (suggest setting this parameter to be about 2/3 of the disk radius (in pixel)). 
 %   :nch: number of channels to be used; default is 5.
 %   
@@ -17,8 +17,8 @@ function [auc, snr,t_sa, t_sp, meanSA, meanSP, meanSig, tplimg, chimg, k_ch]=lg_
 %   :t_sa: t-scores of SA cases
 %   :t_sp: t-scores of SP cases
 %   :meanSA: mean of training SP ROIs 
-%   :meanSP: mean of traning SA ROIs
-%   :meanSig: mean singal images (= meanSP-meanSA)
+%   :meanSP: mean of training SA ROIs
+%   :meanSig: mean signal images (= meanSP-meanSA)
 %   :tplimg: the template of the model observer
 %   :chimg: channel images
 %   :k_ch: the channelized data covariance matrix estimated from the training data 

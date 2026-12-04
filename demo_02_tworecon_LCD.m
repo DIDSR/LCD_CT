@@ -40,7 +40,7 @@ observers = {LG_CHO_2D()};
 %              GABOR_CHO_2D(),...
 %              };
 %% Select datasets
-% download if necesarry
+% download if necessary
 base_directory = 'data';
 if use_large_dataset
     large_dataset_directory = fullfile(base_directory, 'large_dataset');

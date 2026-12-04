@@ -145,7 +145,7 @@ for i=1:length(observers)
         end
         insert_r = get_insert_radius(truth_mask);
         if isa(model_observer, "LG_CHO_2D")
-            model_observer.channel_width = 2/3*insert_r; % necesarry for LG_CHO to update channel width based on expected lesion size
+            model_observer.channel_width = 2/3*insert_r; % necessary for LG_CHO to update channel width based on expected lesion size
         end
 
         sp_imgs = get_ROI_from_truth_mask(truth_mask, signal_present_array, 2*crop_r);

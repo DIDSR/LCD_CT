@@ -19,8 +19,8 @@ function [auc, snr,t_sa, t_sp, meanSA, meanSP, meanSig, tplimg, chimg, k_ch]=gab
 %   :t_sa: t-scores of SA cases
 %   :t_sp: t-scores of SP cases
 %   :meanSA: mean of training SP ROIs 
-%   :meanSP: mean of traning SA ROIs
-%   :meanSig: mean singal images (= meanSP-meanSA)
+%   :meanSP: mean of training SA ROIs
+%   :meanSig: mean signal images (= meanSP-meanSA)
 %   :tplimg: the template of the model observer
 %   :chimg: channel images
 %   :k_ch: the channelized data covariance matrix estimated from the training data 
@@ -65,7 +65,7 @@ theta = [0:pi/ntheta:pi/ntheta*(ntheta-1)];
 f0=1/8;
 for i=1:nband
     f1 = f0/2; 
-    fc = (f0+f1)/2; %central freqency of the ocative band[f1, f0]
+    fc = (f0+f1)/2; %central frequency of the octave band[f1, f0]
     wf = f0-f1;  %bandwidth
     ws = 4*log(2)/(pi*wf);
     amp = exp(-4*log(2).*r2/ws^2);

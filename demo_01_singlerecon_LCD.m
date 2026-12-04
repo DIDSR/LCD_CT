@@ -17,7 +17,7 @@ end
 dose = 100;
 
 %% Select datasets
-% download if necesarry
+% download if necessary
 base_directory = 'data';
 if use_large_dataset
     large_dataset_directory = fullfile(base_directory, 'large_dataset');

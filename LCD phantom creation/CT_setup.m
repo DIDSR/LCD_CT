@@ -7,7 +7,7 @@
 
 down = 1;%Downsample rate. set it to "1" to generate 512x512 full size image 
          %Set "down" to 2 to generate downsampled sinogram/image to save 
-         %compuation time for testing purpose.
+         %computation time for testing purpose.
 if(down>1)
     disp(sprintf('Downsample rate is: down=%d for testing purpose. \nYou can set down=1 to generate full-size images.', down));
 end

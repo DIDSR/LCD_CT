@@ -2,7 +2,7 @@ function xtrue = find_insert_centers(signal_present_image, smoothing_window_size
 % given a signal-present MITA-LCD image with 14, 7, 5, and 3 HU inserts, segment the inserts and yield a noise-free ground truth mask
 % :param signal_present_image: high dose/low noise MITA-LCD signal-present image used to find centers
 % :param smoothing_window_size: [optional] defaults to 11 pixels wide. Larger values can be used to increase smoothing of image to help find circlular inserts in highly noisy images
-% :param search_range: [optional] circle radius serch range in pixels to detect circlar inserts. Try `help imfindcircles` to learn more
+% :param search_range: [optional] circle radius search range in pixels to detect circular inserts. Try `help imfindcircles` to learn more
 
   if ~exist('smoothing_window_size', 'var')
     smoothing_window_size = 11;

@@ -55,7 +55,7 @@ fovmask = sqrt((ig.xg).^2+(ig.yg).^2)>=fov/2;
 bkg_true = imgpatient-1000; %offset by 1000 to make water HU = 0
 bkg_true(fovmask)= -1000;  %set the value outside of the FOV to be air.
 
-% Creat disk module (by inserting four low-contrast disk objects to the patient slice)
+% Create disk module (by inserting four low-contrast disk objects to the patient slice)
 
 disk_ctr = [250 194; 180 126; 253 90; 298 110]; % Coordinates of the four disk centers, in pixel unit 
 ells_disk = [                                
