@@ -62,7 +62,7 @@ Contributing other pages to the manual requires two steps:
 
 	my_new_doc_page
 
-Writting rst files
+Writing rst files
 ------------------
 
 reStructuredText is mostly plain text with a few special rules for defining headers and cross-references. Like `Markdown <https://en.wikipedia.org/wiki/Markdown>`_, it is a common format for writing technical documentation for software. "rst" stands for `reStructuredText <https://en.wikipedia.org/wiki/ReStructuredText>`_. The content in the :ref:`docstrings_ref` after the comment symbol "%" is also written in rst format.

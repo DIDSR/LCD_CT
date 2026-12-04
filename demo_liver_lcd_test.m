@@ -70,7 +70,7 @@ for iI = 1:n_I0
     sa_allrecon = zeros(nx, ny, n_sa, n_recon_option);
     for k=1:n_recon_option
         
-        % construct filenames according the saved data strucutre
+        % construct filenames according the saved data structure
         recon_option = all_recon_type{k};
         I0_string = ['I0_' sprintf('%03d', dose(iI))];
         folder_sp = [data_folder 'sp/' I0_string  '/' recon_option '/'];

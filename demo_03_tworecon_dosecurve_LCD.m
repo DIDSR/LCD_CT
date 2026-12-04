@@ -25,7 +25,7 @@ observers = {LG_CHO_2D()};
 %              };
 
 %% Select datasets
-% download if necesarry
+% download if necessary
 base_directory = 'data';
 if use_large_dataset
     fullfile(base_directory, 'large_dataset');

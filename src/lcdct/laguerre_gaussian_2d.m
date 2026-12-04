@@ -5,7 +5,7 @@ function u=laguerre_gaussian_2d(x,J,h)
 %
 %       x: 1d vector of pixel locations
 %       J: # of channels
-%       h: the Guassian width 
+%       h: the Gaussian width 
 %
 %2009, R Zeng, FDA/CDRH/OSEL
 xsize=size(x);

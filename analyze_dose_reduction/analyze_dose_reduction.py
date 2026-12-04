@@ -4,7 +4,7 @@ Created on Tue Aug 25 11:07:37 2026
 
 @author: RXZ4 & FDA-ELSA
 
-This pyton code analyzes the dose reduction percentages of the DL method relative 
+This python code analyzes the dose reduction percentages of the DL method relative 
 to the reference FBP for maintaining low-contrast detectability. The inputs are 
 the AUC results of a deep-learning and a baseline FBP reconstruction method across
 multiple dose levels obtained from a LCD test. 

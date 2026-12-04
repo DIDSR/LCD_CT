@@ -25,7 +25,7 @@ if(~isstruct(info)), info=mha_read_header(info); end
 switch(lower(info.DataFile))
     case 'local'
     otherwise
-    % Seperate file
+    % Separate file
     info.Filename=fullfile(fileparts(info.Filename),info.DataFile);
 end
         

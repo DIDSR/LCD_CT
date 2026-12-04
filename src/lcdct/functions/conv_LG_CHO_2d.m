@@ -3,7 +3,7 @@ function [auc, snr,chimg,tplimg,meanSP,meanSA,meanSig, k_ch, t_sp, t_sa]=conv_LG
 %
 % Based on the paper: Diaz et al, IEEE-tmi-34(7), 2015, "Derivation of an observer model adapted to irregular signals based on covolution channels" <https://pubmed.ncbi.nlm.nih.gov/25622313/>
 % 
-% :Paremeters:
+% :Parameters:
 %
 %  :testimg_sa: the test set of signal-absent, a stack of 2D array
 %  :testimg_sp: the test set of signal-present
