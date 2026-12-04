@@ -33,7 +33,8 @@ Issues = "https://github.com/DIDSR/LCD_CT/issues"
 
 [tool.codespell]
 # Ref: https://github.com/codespell-project/codespell#using-a-config-file
-skip = '.git,.gitignore,.gitattributes,*.pdf'
+skip = '.git,.git-meta,.gitignore,.gitattributes,.*cache,.venv,.tox,.eggs,*.egg-info,__pycache__,*.pdf,*.svg,*.css,*.min.*,.npm,*/i18n/*,*/build/*,*.raw,*.doctree,*.pickle,*.inv'
 check-hidden = true
 ignore-regex = '^\s*"image/\S+": ".*'
-# ignore-words-list = ''
+# LKE - acronym "Location Known Exactly"; combin - variable for binomial coefficients
+ignore-words-list = 'lke,combin'
