@@ -18,7 +18,7 @@ function [auc, snr,t_sa, t_sp, meanSA, meanSP, meanSig, tplimg, chimg, k_ch]=lg_
 %   :t_sp: t-scores of SP cases
 %   :meanSA: mean of training SP ROIs 
 %   :meanSP: mean of traning SA ROIs
-%   :meanSig: mean singal images (= meanSP-meanSA)
+%   :meanSig: mean signal images (= meanSP-meanSA)
 %   :tplimg: the template of the model observer
 %   :chimg: channel images
 %   :k_ch: the channelized data covariance matrix estimated from the training data 

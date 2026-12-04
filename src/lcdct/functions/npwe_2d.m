@@ -18,7 +18,7 @@ function [auc, snr, t_sp, t_sa, meanSA,meanSP,meanSig, tplimg, eyefunc]=npwe_2d(
 %   :t_sa: t-scores of SA cases
 %   :meanSA: mean of training SP ROIs 
 %   :meanSP: mean of traning SA ROIs
-%   :meanSig: mean singal images (= meanSP-meanSA)
+%   :meanSig: mean signal images (= meanSP-meanSA)
 %   :tplimg: the template of the model observer
 %   :eyefunc: the eye function in spatial domain
 % 

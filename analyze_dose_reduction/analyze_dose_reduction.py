@@ -392,7 +392,7 @@ def analyze_dose_reduction(
                     fillstyle='none')
 
     # ------------------------------------------------------------------
-    # Step 3: Calculate dose reduction perentages
+    # Step 3: Calculate dose reduction percentages
     # apply Monte Carlo method for uncertainty estimation (mean, std, 95% CI)
     # ------------------------------------------------------------------
     print(f"\nRunning Monte Carlo uncertainty estimation with n_mc={n_mc}...")

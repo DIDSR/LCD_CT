@@ -15,7 +15,7 @@ function ground_truth = approximate_groundtruth(base_directory, ground_truth_fil
 % |       |-- signal_present_XXX.raw
 % |       |-- signal_present.mhd
 %
-% :param ground_truth_filename: [optional] full pathname to the file where the estimagte ground truth image will be saved to. Defaults to `ground_truth.mhd`
+% :param ground_truth_filename: [optional] full pathname to the file where the estimated ground truth image will be saved to. Defaults to `ground_truth.mhd`
 % :param offset: [optional] subtract a constant HU value from all pixels. Can be useful if loading from int16 images where only positive values ares kept, thus subtracting an offset would yield the correct HU alues, say negative values in air.
 %
 % :return ground_truth: ground truth image used as input for themake_auc
